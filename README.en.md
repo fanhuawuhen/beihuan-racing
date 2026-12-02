@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · [Play online](https://fanhuawuhen.github.io/beihuan-racing/)
 
-Drive a triple-motor, all-wheel-drive race car based on the Xiaomi SU7 Ultra Prototype in a single-lap time trial on the 20.832 km Nürburgring Nordschleife T13 layout. The route has four timed sectors and includes the banked Karussell and the Xiaomi-branded bridge between Aremberg and Fuchsröhre.
+Drive a triple-motor, all-wheel-drive race car based on the Xiaomi SU7 Ultra Prototype in a single-lap time trial on the 20.832 km Nürburgring Nordschleife T13 layout. The route has four timed sectors and includes the banked Karussell. Orange markers identify the Xiaomi bridge, Audi Sport gantry, and Bilstein bridge, with names displayed as you approach.
 
 ## Start a time trial
 
@@ -11,7 +11,7 @@ Drive a triple-motor, all-wheel-drive race car based on the Xiaomi SU7 Ultra Pro
 3. Leave Braking Guide (刹车引导) and Ghost (跟跑幽灵) enabled for your first lap. The reference selector (参考) switches between the in-game AI lap and a ghost reconstructed from real-car telemetry.
 4. Select Start Time Trial (开始计时赛) and wait for the countdown. The default camera is Cockpit. You can also use Near Chase, Far Chase, or Hood.
 
-The driving HUD shows lap time, sector times, speed, driving score, and your gap to the ghost. The route preview shows the direction and distance to the next turn. The braking guide adds braking cues and target speeds. The overview map shows lap distance, sector markers, and the Xiaomi bridge.
+The driving HUD shows lap time, sector times, speed, driving score, and your gap to the ghost. The route preview shows the direction and distance to the next turn. The braking guide adds braking cues and target speeds. The overview map shows lap distance, sector markers, and the advertising bridges.
 
 ## Driving controls
 
@@ -52,13 +52,13 @@ The finish screen shows your lap time, sector times, top and average speeds, and
 
 ## Ghosts and replays
 
-- **Reference laps.** Open Ghost Replay (幽灵实况) from the main menu. Choose the dry-weather **06:18.187** in-game AI run or the **06:46.874** ghost reconstructed from real-car telemetry. Enable the on-track ghost to follow the selected reference while driving and see your time gap.
+- **Reference laps.** Open Ghost Replay (幽灵实况) from the main menu. Choose the dry-weather **06:18.187** AI run, Xiaomi's first **06:46.874** lap (October 28, 2024), or its second **06:22.091** lap (April 1, 2025). Each real-car ghost uses telemetry from its own onboard video, with position estimated along the track. Enable the on-track ghost to follow the selected lap and see your time gap.
 - **Your laps.** Select Replay This Lap (回看本圈) at the finish or Replay Latest Lap (回看最近一圈) on the leaderboard (积分榜). A top-three entry with saved replay data also offers a player replay from its lap details.
 - **Playback.** Drag the timeline, pause or resume, select a speed from 0.5× to 4×, or switch cameras. On a keyboard, `←` / `→` skip five seconds. AI and player replays show steering, throttle, brake, and handbrake inputs. The real-car reference shows the available telemetry. In the AI replay, seek to around **01:14–01:16** to watch the car approach and pass under the Xiaomi bridge.
-- **Compare onboard footage.** In a reference replay, choose Compare Footage (对比原片…) and select the matching onboard video from your device. Sync by track position or lap time, or switch to live driving for a side-by-side comparison.
+- **Compare onboard footage.** In a reference replay, choose Compare Footage (对比原片…) and select the matching local video of the first or second lap. Sync by estimated track position or lap time, or switch to live driving for a side-by-side comparison. [Official second-lap video](https://weibo.com/7871239944/PymfOgSdM)
 
 ## 3D garage
 
-Open 3D Garage (3D 车库) from the main menu to inspect the car and its specifications. Drag to rotate and use the mouse wheel or `+ / −` buttons to zoom. You can choose a front, side, or rear view, open the driver's door, or enter the cabin to inspect the driving position, instruments, seat, and roll cage.
+Open 3D Garage (3D 车库) from the main menu to see the bright yellow paint, black lightning graphics, and white wheels. Drag to rotate and use the mouse wheel or `+ / −` buttons to zoom. You can choose a front, side, or rear view, open the driver's door, or enter the cabin to inspect the driving position, instruments, seat, and roll cage.
 
 Track data comes from [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL 1.0), with elevation from Mapzen Terrain Tiles. The recolored car model is by [MattDoesBlender](https://sketchfab.com/3d-models/xiaomi-su7-ultra-3aaba113ebfa4075b4be397a90f0fac6) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
