@@ -2,26 +2,63 @@
 
 [简体中文](README.md) · [Play online](https://fanhuawuhen.github.io/beihuan-racing/)
 
-Beihuan Racing is a browser-based time trial on the 20.832 km Nürburgring Nordschleife T13 layout. The car is based on the Xiaomi SU7 Ultra Prototype.
+Drive a triple-motor, all-wheel-drive race car based on the Xiaomi SU7 Ultra Prototype in a single-lap time trial on the 20.832 km Nürburgring Nordschleife T13 layout. The route has four timed sectors and includes the banked Karussell and the Xiaomi-branded bridge between Aremberg and Fuchsröhre.
 
-## Playing
+## Start a time trial
 
-- Open the online game or download `index.html` from this repository and open it offline. A browser with WebGL 2 support is required.
-- On a keyboard, use `W / S` for throttle and braking, `A / D` for steering, Space for the handbrake, `C` for the camera, and Esc to pause. On a compatible gamepad, steer with the left stick and use the right and left triggers for throttle and braking.
-- On a phone, enable tilt steering in landscape. Raise the right edge to turn left or the left edge to turn right. Touch the left side to brake or reverse and the right side to accelerate. Portrait mode offers touch steering. Rotating the screen keeps the lap timer running.
-- Use the feedback test in Phone Controls to check road feedback. Browsers with the Web Vibration API use the phone's motor. iPhone Safari and other browsers without that API use a brief sound and a screen-edge cue.
-- Cockpit is the default camera. After finishing, select the current-lap replay. The leaderboard can replay the latest lap and any top-three entries with archived data. Scores and player replays are stored in the current browser.
-- Ghost Replay includes a dry-weather AI lap and a real-car reference. The orange marker on the overview map identifies the bridge carrying Xiaomi branding between Aremberg and Fuchsröhre.
+1. Open the online game or download `index.html` from this repository and open it offline in a browser with WebGL 2 support. Use the online version to enable tilt steering on a phone.
+2. On the main menu, choose dry or rainy weather and daytime, dusk, or night. The wet track has less grip, so leave more braking distance before a corner.
+3. Leave Braking Guide (刹车引导) and Ghost (跟跑幽灵) enabled for your first lap. The reference selector (参考) switches between the in-game AI lap and a ghost reconstructed from real-car telemetry.
+4. Select Start Time Trial (开始计时赛) and wait for the countdown. The default camera is Cockpit. You can also use Near Chase, Far Chase, or Hood.
 
-## Updating GitHub Pages
+The driving HUD shows lap time, sector times, speed, driving score, and your gap to the ghost. The route preview shows the direction and distance to the next turn. The braking guide adds braking cues and target speeds. The overview map shows lap distance, sector markers, and the Xiaomi bridge.
 
-Run these commands from the development workspace that contains both `开发/` and `beihuan-racing/`. The first command installs the locked dependencies before the first build. Publishing requires write access to the GitHub repository.
+## Driving controls
 
-```sh
-npm --prefix 开发 ci
-npm --prefix 开发 run deploy
-```
+| Action | Keyboard | Standard-mapped gamepad |
+| --- | --- | --- |
+| Accelerate | `W` / `↑` | `RT` / `R2` / `ZR` |
+| Brake / reverse | `S` / `↓` | `LT` / `L2` / `ZL` |
+| Steer | `A` / `D` or `←` / `→` | Left stick or D-pad left / right |
+| Handbrake | Space | `LB` / `L1` / `L` |
+| Reset car | `R` | Top face button |
+| Change camera | `C` | `RB` / `R1` / `R` |
+| Start / pause | Enter / Esc | Menu / Options / Plus |
+| Toggle audio, braking guide, and ghost | `M`, `B`, `G` | Corresponding on-screen controls |
 
-For subsequent updates, run the second command. It synchronizes the release branch, rebuilds the standalone page, and pushes the updated `index.html` to `main` for GitHub Pages to deploy. The release checkout needs a clean `main` branch. To check authentication, run `git -C beihuan-racing push --dry-run origin main`.
+Keep holding the brake after the car stops to reverse. Keyboard throttle and brake inputs are 100% while held and 0% when released. Analog triggers give continuous control of throttle and braking beyond the initial dead zone. You can also use D-pad up and down for throttle and braking. After connecting a controller, press any button on the game page and open the Gamepad panel to see the mapping and rumble support.
 
-Track geometry is based on OpenStreetMap data (ODbL 1.0). Elevation data comes from Mapzen Terrain Tiles. Car model credit goes to MattDoesBlender (CC BY 4.0).
+### Phone controls and tilt steering
+
+- **Touch steering.** Hold a direction button to steer and use the separate throttle, brake, and handbrake controls. Pause, Reset, Audio, and the camera selector are in the top toolbar.
+- **Tilt steering.** Hold your phone in landscape, open Phone Controls (手机控制), enable motion input (启用重力感应), and grant permission when prompted. Calibrate with the phone in your normal grip and check the steering preview. Raise the right edge to turn left, or the left edge to turn right. Hold the left half of the screen to brake or reverse, and the right half to accelerate.
+- Portrait mode offers touch steering. The lap timer keeps running when the screen rotates. Select Fullscreen to use the mode available in your browser. On iPhone Safari, follow the in-game prompt to hide the toolbar or open the game from the Home Screen as a web app.
+- Use Test Feedback under Phone Controls to check road feedback. Browsers that support web vibration can use the phone's motor. iPhone Safari uses screen-edge cues and short sounds. On iPhone Safari with Audio Session support, starting a race or replay routes game audio through media volume. The in-game Audio toggle still controls sound.
+
+## Scoring and leaderboard
+
+Each lap starts at **100.0 points**. Drive through every checkpoint, then work on improving your time. The leaderboard keeps the ten highest-ranked completed laps. A higher driving score ranks first, with faster lap times breaking ties.
+
+| Penalty | Points per event | Trigger |
+| --- | ---: | --- |
+| Guardrail contact | 0.10 / 0.50 / 1.00 | Three levels based on impact speed toward the guardrail. A single contact counts at its highest level |
+| Reset | 5.00 | Resetting after the start returns the car to the latest checkpoint while the timer keeps running |
+| Prolonged kerb contact | 0.30 | After 0.8 seconds along the edge while moving, then every 2 seconds |
+| Leaving the track | 0.80 | After 0.45 seconds in the runoff area while moving, then every 1.5 seconds |
+| Driving the wrong way | 1.00 | After 2 seconds above 9 km/h in the wrong direction, then every 3 seconds |
+| Sustained drift | 0.01 | Above 24 km/h with at least 12° between the car's heading and travel direction for 0.45 seconds, once per loss of grip |
+
+The finish screen shows your lap time, sector times, top and average speeds, and penalty breakdown. Scores and player replays are saved in the current browser.
+
+## Ghosts and replays
+
+- **Reference laps.** Open Ghost Replay (幽灵实况) from the main menu. Choose the dry-weather **06:18.187** in-game AI run or the **06:46.874** ghost reconstructed from real-car telemetry. Enable the on-track ghost to follow the selected reference while driving and see your time gap.
+- **Your laps.** Select Replay This Lap (回看本圈) at the finish or Replay Latest Lap (回看最近一圈) on the leaderboard (积分榜). A top-three entry with saved replay data also offers a player replay from its lap details.
+- **Playback.** Drag the timeline, pause or resume, select a speed from 0.5× to 4×, or switch cameras. On a keyboard, `←` / `→` skip five seconds. AI and player replays show steering, throttle, brake, and handbrake inputs. The real-car reference shows the available telemetry. In the AI replay, seek to around **01:14–01:16** to watch the car approach and pass under the Xiaomi bridge.
+- **Compare onboard footage.** In a reference replay, choose Compare Footage (对比原片…) and select the matching onboard video from your device. Sync by track position or lap time, or switch to live driving for a side-by-side comparison.
+
+## 3D garage
+
+Open 3D Garage (3D 车库) from the main menu to inspect the car and its specifications. Drag to rotate and use the mouse wheel or `+ / −` buttons to zoom. You can choose a front, side, or rear view, open the driver's door, or enter the cabin to inspect the driving position, instruments, seat, and roll cage.
+
+Track data comes from [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) (ODbL 1.0), with elevation from Mapzen Terrain Tiles. The recolored car model is by [MattDoesBlender](https://sketchfab.com/3d-models/xiaomi-su7-ultra-3aaba113ebfa4075b4be397a90f0fac6) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
