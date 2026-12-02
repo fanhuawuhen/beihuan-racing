@@ -9,6 +9,7 @@ Beihuan Racing is a browser-based time trial on the 20.832 km Nürburgring Nords
 - Open the online game or download `index.html` from this repository and open it offline. A browser with WebGL 2 support is required.
 - On a keyboard, use `W / S` for throttle and braking, `A / D` for steering, Space for the handbrake, `C` for the camera, and Esc to pause. On a compatible gamepad, steer with the left stick and use the right and left triggers for throttle and braking.
 - On a phone, enable tilt steering in landscape. Raise the right edge to turn left or the left edge to turn right. Touch the left side to brake or reverse and the right side to accelerate. Portrait mode offers touch steering. Rotating the screen keeps the lap timer running.
+- Use the feedback test in Phone Controls to check road feedback. Browsers with the Web Vibration API use the phone's motor. iPhone Safari and other browsers without that API use a brief sound and a screen-edge cue.
 - Cockpit is the default camera. After finishing, select the current-lap replay. The leaderboard can replay the latest lap and any top-three entries with archived data. Scores and player replays are stored in the current browser.
 - Ghost Replay includes a dry-weather AI lap and a real-car reference. The orange marker on the overview map identifies the bridge carrying Xiaomi branding between Aremberg and Fuchsröhre.
 
