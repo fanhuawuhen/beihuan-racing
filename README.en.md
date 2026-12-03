@@ -15,6 +15,8 @@ The driving HUD shows lap time, sector times, speed, driving score, and your gap
 
 During a timed lap, the **FPS** counter in the upper-right corner updates every half second. Select FPS to hide or show the number. The browser remembers your choice.
 
+In Cockpit view, the dashboard screen shows live throttle and brake input percentages and the steering wheel angle in degrees, to the left or right. In Near Chase, Far Chase, and Hood views, the same readings appear next to the speedometer in the lower-right corner.
+
 ### Spoken pace notes
 
 1. Enable Spoken Pace Notes (语音路书) on the main menu and choose Chinese or English. If the browser offers one voice for that language, the game selects it automatically. If it offers several, choose one under Voice (音色). The game remembers your choice for each language.
