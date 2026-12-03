@@ -52,10 +52,11 @@ The finish screen shows your lap time, sector times, top and average speeds, and
 
 ## Ghosts and replays
 
-- **Reference laps.** Open Ghost Replay (幽灵实况) from the main menu. Choose the dry-weather **06:18.187** AI run, Xiaomi's first **06:46.874** lap (October 28, 2024), or its second **06:22.091** lap (April 1, 2025). Each real-car ghost uses telemetry from its own onboard video, with position estimated along the track. Enable the on-track ghost to follow the selected lap and see your time gap.
+- **Reference laps.** Open Ghost Replay (幽灵实况) from the main menu. Choose the dry-weather **06:18.187** AI run, Xiaomi's first **06:46.874** lap (October 28, 2024), or its second **06:22.091** lap (April 1, 2025). Each real-car ghost uses telemetry from its own onboard video, with position estimated along the track.
+- **Race your own ghost.** After completing a lap, return to the main menu. In Reference (参考), select My Latest Lap (我的最近一圈) or a leaderboard entry with a saved replay. Enable Ghost (跟跑幽灵) and start a time trial. The blue ghost follows the recorded line, and the HUD shows the time gap at your current track position.
 - **Your laps.** Select Replay This Lap (回看本圈) at the finish or Replay Latest Lap (回看最近一圈) on the leaderboard (积分榜). A top-three entry with saved replay data also offers a player replay from its lap details.
 - **Playback.** Drag the timeline, pause or resume, select a speed from 0.5× to 4×, or switch cameras. On a keyboard, `←` / `→` skip five seconds. AI and player replays show steering, throttle, brake, and handbrake inputs. The real-car reference shows the available telemetry. In the AI replay, seek to around **01:14–01:16** to watch the car approach and pass under the Xiaomi bridge.
-- **Compare onboard footage.** In a reference replay, choose Compare Footage (对比原片…) and select the matching local video of the first or second lap. Sync by estimated track position or lap time, or switch to live driving for a side-by-side comparison. [Official second-lap video](https://weibo.com/7871239944/PymfOgSdM)
+- **Compare onboard footage.** Get the first or second lap video from its official Weibo page, then open Compare Footage (对比原片…) in Ghost Replay and select the matching MP4 on your device. Sync by estimated track position or lap time, or switch to live driving for a side-by-side comparison. [Official first lap, 06:46.874](https://weibo.com/tv/show/1034:5094793886236718?from=old_pc_videoshow) · [Official second lap, 06:22.091](https://weibo.com/7871239944/PymfOgSdM)
 
 ## 3D garage
 
