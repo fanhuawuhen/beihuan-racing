@@ -11,7 +11,15 @@ Drive a triple-motor, all-wheel-drive race car based on the Xiaomi SU7 Ultra Pro
 3. Leave Braking Guide (刹车引导) and Ghost (跟跑幽灵) enabled for your first lap. The reference selector (参考) switches between the in-game AI lap and a ghost reconstructed from real-car telemetry.
 4. Select Start Time Trial (开始计时赛) and wait for the countdown. The default camera is Cockpit. You can also use Near Chase, Far Chase, or Hood.
 
-The driving HUD shows lap time, sector times, speed, driving score, and your gap to the ghost. The route preview shows the direction and distance to the next turn. The braking guide adds braking cues and target speeds. The overview map shows lap distance, sector markers, and the advertising bridges.
+The driving HUD shows lap time, sector times, speed, driving score, and your gap to the ghost. The translucent route preview covers the next 320 metres and shows the direction and distance to the next turn. The braking guide adds braking cues and target speeds. The overview map shows lap distance, sector markers, and the advertising bridges.
+
+During a timed lap, the **FPS** counter in the upper-right corner updates every half second. Select FPS to hide or show the number. The browser remembers your choice.
+
+### Spoken pace notes
+
+1. Enable Spoken Pace Notes (语音路书) on the main menu and choose Chinese or English. If the browser offers one voice for that language, the game selects it automatically. If it offers several, choose one under Voice (音色). The game remembers your choice for each language.
+2. Select Preview (试听) to hear a sample. Available voices depend on your browser. Voices marked 联网 require an internet connection.
+3. On a timed lap, the game uses your speed to time calls for sharp corners and hairpins. It aims to finish each call about 150 metres before the first corner. Nearby corners are grouped into one call that gives their directions and the distances between them. Game audio briefly drops during each call.
 
 ## Driving controls
 
