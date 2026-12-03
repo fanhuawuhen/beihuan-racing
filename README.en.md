@@ -2,7 +2,9 @@
 
 [简体中文](README.md) · [Play online](https://fanhuawuhen.github.io/beihuan-racing/)
 
-Drive a triple-motor, all-wheel-drive race car based on the Xiaomi SU7 Ultra Prototype in a single-lap time trial on the 20.832 km Nürburgring Nordschleife T13 layout. The route has four timed sectors and includes the banked Karussell. Orange markers identify the Xiaomi bridge, Audi Sport gantry, and Bilstein bridge, with names displayed as you approach.
+Drive a triple-motor, all-wheel-drive race car based on the Xiaomi SU7 Ultra Prototype in a single-lap time trial on the 20.832 km Nürburgring Nordschleife T13 layout. The course has four timed sectors, and the current dry-weather AI reference lap is **06:11.548**. Open the quick guide (玩法说明) on the main menu for a summary of the controls and replay options.
+
+The T13 Test & Performance Center sits next to the timing line. Both Karussell turns have inner banked concrete lanes, and the larger turn blends into the outer asphalt. The overview map marks the advertising bridges, and the HUD names notable sections as you approach.
 
 ## Start a time trial
 
@@ -40,8 +42,9 @@ Keep holding the brake after the car stops to reverse. Keyboard throttle and bra
 
 ### Phone controls and tilt steering
 
-- **Touch steering.** Hold a direction button to steer and use the separate throttle, brake, and handbrake controls. Pause, Reset, Audio, and the camera selector are in the top toolbar.
-- **Tilt steering.** Hold your phone in landscape, open Phone Controls (手机控制), enable motion input (启用重力感应), and grant permission when prompted. Calibrate with the phone in your normal grip and check the steering preview. Raise the right edge to turn left, or the left edge to turn right. Hold the left half of the screen to brake or reverse, and the right half to accelerate.
+- **Pedal modes.** Choose a mode on the main menu or under Phone Controls (手机控制). The default button mode applies 100% while held. In linear mode, touching anywhere on a pedal applies input immediately, from about 10% at the bottom to 100% at the top. Drag to adjust and release to return to zero. The brake takes priority when both pedals are held. To reverse in linear mode, stop and hold the brake near the top. Your mode is saved in the browser.
+- **Touch steering.** Use the direction buttons on the left and the two pedals on the right. The top toolbar contains Pause, Reset, Audio, and the camera selector.
+- **Tilt steering.** Hold your phone in landscape, open Phone Controls, enable motion input (启用重力感应), and grant permission when prompted. Calibrate with the phone in your normal grip. Raise the right edge to turn left, or the left edge to turn right. The left pedal brakes and the right pedal accelerates.
 - Portrait mode offers touch steering. The lap timer keeps running when the screen rotates. Select Fullscreen to use the mode available in your browser. On iPhone Safari, follow the in-game prompt to hide the toolbar or open the game from the Home Screen as a web app.
 - Use Test Feedback under Phone Controls to check road feedback. Browsers that support web vibration can use the phone's motor. iPhone Safari uses screen-edge cues and short sounds. On iPhone Safari with Audio Session support, starting a race or replay routes game audio through media volume. The in-game Audio toggle still controls sound.
 
@@ -62,7 +65,7 @@ The finish screen shows your lap time, sector times, top and average speeds, and
 
 ## Ghosts and replays
 
-- **Reference laps.** Open Ghost Replay (幽灵实况) from the main menu. Choose the dry-weather **06:18.187** AI run, Xiaomi's first **06:46.874** lap (October 28, 2024), or its second **06:22.091** lap (April 1, 2025). Each real-car ghost uses telemetry from its own onboard video, with position estimated along the track.
+- **Reference laps.** Open Ghost Replay (幽灵实况) from the main menu. Choose the dry-weather **06:11.548** AI run, Xiaomi's first **06:46.874** lap (October 28, 2024), or its second **06:22.091** lap (April 1, 2025). Each real-car ghost uses telemetry from its own onboard video, with position estimated along the track.
 - **Race your own ghost.** After completing a lap, return to the main menu. In Reference (参考), select My Latest Lap (我的最近一圈) or a leaderboard entry with a saved replay. Enable Ghost (跟跑幽灵) and start a time trial. The blue ghost follows the recorded line, and the HUD shows the time gap at your current track position.
 - **Your laps.** Select Replay This Lap (回看本圈) at the finish or Replay Latest Lap (回看最近一圈) on the leaderboard (积分榜). A top-three entry with saved replay data also offers a player replay from its lap details.
 - **Playback.** Drag the timeline, pause or resume, select a speed from 0.5× to 4×, or switch cameras. On a keyboard, `←` / `→` skip five seconds. AI and player replays show steering, throttle, brake, and handbrake inputs. The real-car reference shows the available telemetry. In the AI replay, seek to around **01:14–01:16** to watch the car approach and pass under the Xiaomi bridge.
