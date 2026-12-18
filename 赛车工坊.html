@@ -67,8 +67,9 @@ button:disabled { opacity: .48; cursor: default; }
 .brand { font-size: 16px; font-weight: 800; text-decoration: none; white-space: nowrap; }
 .brand span { color: var(--accent); font: 12px ui-monospace, monospace; margin-left: 8px; }
 .topbar-title { border-left: 1px solid var(--edge); padding-left: 22px; color: var(--muted); }
-.race-link { margin-left: auto; color: var(--accent); white-space: nowrap; text-decoration: none; padding: 8px 0; }
-.race-link:hover { text-decoration: underline; }
+.tutorial-link { margin-left: auto; }
+.tutorial-link, .race-link { color: var(--accent); white-space: nowrap; text-decoration: none; padding: 8px 0; }
+.tutorial-link:hover, .race-link:hover { text-decoration: underline; }
 main:has(.workflow-panel:not([hidden])) { max-width: 1040px; padding-top: clamp(24px, 7vh, 86px); }
 main {
   padding: 24px clamp(16px, 4vw, 58px) 48px;
@@ -264,6 +265,9 @@ input[aria-invalid="true"], textarea[aria-invalid="true"], select[aria-invalid="
   .topbar { gap: 12px; min-height: 54px; }
   .topbar-title { padding-left: 12px; }
 }
+@media (max-width: 360px) {
+  .brand span { display: none; }
+}
 @media (max-width: 540px) {
   .topbar-title { display: none; }
   .view-toolbar button { flex: 1; padding-inline: 5px; min-height: 36px; }
@@ -290,6 +294,7 @@ input[aria-invalid="true"], textarea[aria-invalid="true"], select[aria-invalid="
   <header class="topbar">
     <a class="brand" href="./">北环竞速<span>2.0.0</span></a>
     <span class="topbar-title">赛车工坊</span>
+    <a class="tutorial-link" href="https://v.douyin.com/aAlnP0EUyvU/" target="_blank" rel="noopener noreferrer" aria-label="赛车工坊视频教程（在新窗口打开抖音）">视频教程 ↗</a>
     <a class="race-link" href="./">返回赛道 ↗</a>
   </header>
   <main>

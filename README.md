@@ -1,6 +1,6 @@
 # 北环竞速 2.0.0
 
-[在线游玩](https://fanhuawuhen.github.io/beihuan-racing/) · [打开赛车工坊](https://fanhuawuhen.github.io/beihuan-racing/%E8%B5%9B%E8%BD%A6%E5%B7%A5%E5%9D%8A.html) · [English](README.en.md)
+[在线游玩](https://fanhuawuhen.github.io/beihuan-racing/) · [打开赛车工坊](https://fanhuawuhen.github.io/beihuan-racing/%E8%B5%9B%E8%BD%A6%E5%B7%A5%E5%9D%8A.html) · [赛车工坊视频教程（抖音）](https://v.douyin.com/aAlnP0EUyvU/) · [English](README.en.md)
 
 驾驶内置的小米 SU7 Ultra 原型车模拟赛车，或带上自己调校的车，在纽博格林北环 T13 布局挑战单圈。全长 **20.832 公里**，分四段计时。晴天 AI 参考圈为 **06:04.480**。
 

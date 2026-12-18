@@ -1,6 +1,6 @@
 # Beihuan Racing 2.0.0
 
-[Play online](https://fanhuawuhen.github.io/beihuan-racing/) · [Open the workshop](https://fanhuawuhen.github.io/beihuan-racing/%E8%B5%9B%E8%BD%A6%E5%B7%A5%E5%9D%8A.html) · [简体中文](README.md)
+[Play online](https://fanhuawuhen.github.io/beihuan-racing/) · [Open the workshop](https://fanhuawuhen.github.io/beihuan-racing/%E8%B5%9B%E8%BD%A6%E5%B7%A5%E5%9D%8A.html) · [Workshop video tutorial (Douyin, in Chinese)](https://v.douyin.com/aAlnP0EUyvU/) · [简体中文](README.md)
 
 Take the built-in Xiaomi SU7 Ultra prototype simulation or a car you tuned yourself around the Nürburgring Nordschleife. The T13 lap covers **20.832 km** in four timed sectors. The dry-weather AI reference lap is **06:04.480**.
 
