@@ -1,4 +1,4 @@
-# Beihuan Racing 2.0.0
+# Beihuan Racing 2.0.1
 
 [Play online](https://fanhuawuhen.github.io/beihuan-racing/) · [Open the workshop](https://fanhuawuhen.github.io/beihuan-racing/%E8%B5%9B%E8%BD%A6%E5%B7%A5%E5%9D%8A.html) · [Workshop video tutorial (Douyin, in Chinese)](https://v.douyin.com/aAlnP0EUyvU/) · [简体中文](README.md)
 
@@ -8,7 +8,9 @@ For a first lap, pick the weather and select **Start Time Trial (开始计时赛
 
 ## Build a car in the workshop
 
-1. Open **赛车工坊** from the home screen. For a GLB model, choose **新建车辆** → **导入原始车模** → **预览与准备配置**. To adjust an existing workshop ZIP, choose **导入车包微调**.
+The workshop accepts GLB, FBX, OBJ, glTF 2.0 and some USDZ models. You can browse [car models on Aigei](https://www.aigei.com/3d/model/qi_che_1/). Unpack downloaded source archives first. Select one model along with its textures and any `.mtl` or `.bin` files, or use **导入模型文件夹** to preserve subfolders.
+
+1. Open **赛车工坊** from the home screen. For a new model, choose **新建车辆** → **导入原始车模** → **预览与准备配置**. To adjust an existing workshop ZIP, choose **导入车包微调**.
 2. For optional AI assistance, copy the workshop prompt and attach a model you have permission to share in an external tool such as Doubao. Load the resulting `car.glb` and `car.json` separately with **导入优化车模** and **导入 car.json**. The workshop does not upload your model for you.
 3. Check wheel alignment from the side and inspect the cockpit. Tune the chassis, powertrain, brakes and suspension, then preview the sound. Check the model credits, run inspection (验车) and export the car (导出车包).
 4. Select **返回赛道**, import the **final ZIP exported by the workshop** and check the selected car before starting a lap.
