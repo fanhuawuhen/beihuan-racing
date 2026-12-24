@@ -1,12 +1,25 @@
-# Beihuan Racing 2.0.1
+# Beihuan Racing 2.1.7
 
-[Play online](https://fanhuawuhen.github.io/beihuan-racing/) · [Open the workshop](https://fanhuawuhen.github.io/beihuan-racing/%E8%B5%9B%E8%BD%A6%E5%B7%A5%E5%9D%8A.html) · [Workshop video tutorial (Douyin, in Chinese)](https://v.douyin.com/aAlnP0EUyvU/) · [简体中文](README.md)
+[Play in China](https://beihuan.rth1.xyz/) · [Play on GitHub Pages](https://fanhuawuhen.github.io/beihuan-racing/) · [Open the workshop](https://fanhuawuhen.github.io/beihuan-racing/%E8%B5%9B%E8%BD%A6%E5%B7%A5%E5%9D%8A.html) · [简体中文](README.md)
 
-Take the built-in Xiaomi SU7 Ultra prototype simulation or a car you tuned yourself around the Nürburgring Nordschleife. The T13 lap covers **20.832 km** in four timed sectors. The dry-weather AI reference lap is **06:04.480**.
+[Shared car packs](https://pan.quark.cn/s/285f3537064a) · [Workshop video in Chinese](https://v.douyin.com/_wX_k5OdCM8/) · [Request a car](https://f.kdocs.cn/g/y8NHZKBh/) · [View the wishlist](https://www.kdocs.cn/l/clVtrKTSk9Sr)
 
-For a first lap, pick the weather and select **Start Time Trial (开始计时赛)**. Already have a workshop ZIP? Select **Import Car (导入车包)** on the home screen and choose the ZIP directly. Keep the filename and leave the archive intact.
+Take the Xiaomi SU7 Ultra prototype, the production SU7 Ultra with the Track Package, or your own car around the Nürburgring Nordschleife. The **20.832 km** T13 lap has four timed sectors. Play with a keyboard, a gamepad, touch controls or tilt steering.
 
-## Build a car in the workshop
+![SU7 Ultra approaching a right-hand bend](screenshots/nordschleife.jpg)
+
+## Your first lap
+
+- **Drive.** Select 开始计时赛. After the countdown, press `W` to accelerate, `A` / `D` to steer, `S` to brake, `C` to change views and `Esc` to pause.
+- **Switch cars.** Download a ZIP from the [car library](https://pan.quark.cn/s/285f3537064a) and select 导入车包 on the home screen. Leave the ZIP intact. You can [request a car](https://f.kdocs.cn/g/y8NHZKBh/) or [check the wishlist](https://www.kdocs.cn/l/clVtrKTSk9Sr).
+- **Explore the handling.** Open 物理手册 to see how the game calculates speed, drag, downforce, steering, tyre grip and weather. Choose adaptive, sport or simulation steering in 驾驶设置.
+- **Chase a ghost.** From a standing start on dry asphalt, the AI scored 100 points in both the SU7 Ultra prototype (**06:09.932**) and the production car with the Track Package (**07:04.204**). The two cars share a 3D model and have separate physics and records. For an imported car, the AI practises difficult turns in the selected weather and makes five independent timed attempts. In fixed dry conditions it compares two driving styles. Choose 选用幽灵 to chase its fastest valid lap.
+
+![Home screen with car, weather, ghost and physics guide controls](screenshots/menu.jpg)
+
+## Make and share a car pack
+
+After inspection in the [workshop](https://fanhuawuhen.github.io/beihuan-racing/%E8%B5%9B%E8%BD%A6%E5%B7%A5%E5%9D%8A.html), select 导出车包 and send the complete ZIP to a friend. Only distribute models you have permission to share and keep their credits. The recipient can load the file with 导入车包. For a local test, select 导入游戏并前往赛道.
 
 The workshop accepts GLB, FBX, OBJ, glTF 2.0 and some USDZ models. You can browse [car models on Aigei](https://www.aigei.com/3d/model/qi_che_1/). Unpack downloaded source archives first. Select one model along with its textures and any `.mtl` or `.bin` files, or use **导入模型文件夹** to preserve subfolders.
 
@@ -24,7 +37,7 @@ The T13 Test & Performance Center sits next to the timing line. Both Karussell t
 ## Start a time trial
 
 1. Open the game in a browser with WebGL 2. For offline use, save `index.html` and `赛车工坊.html` in the same folder and open each file directly. Use the online game for tilt steering.
-2. On the main menu, choose dry or rainy weather and daytime, dusk, or night. The wet track has less grip, so leave more braking distance before a corner.
+2. On the main menu, choose a season, weather and time of day. Dynamic weather varies along the lap and can include snow in winter. The wet track has less grip, so leave more braking distance before a corner.
 3. Leave Braking Guide (刹车引导) and Ghost (跟跑幽灵) enabled for your first lap. Choose the AI lap or a ghost reconstructed from onboard telemetry under Reference Lap (参考圈).
 4. Select Start Time Trial (开始计时赛) and wait for the countdown. The default camera is Cockpit. You can also use Near Chase, Far Chase, or Hood.
 
@@ -80,7 +93,9 @@ The finish screen shows your lap time, sector times, top and average speeds, and
 
 ## Ghosts and replays
 
-- **Reference laps.** Open Ghost Replay (幽灵实况) from the main menu. Choose the dry-weather **06:04.480** AI run, Xiaomi's first **06:46.874** lap (October 28, 2024), or its second **06:22.091** lap (April 1, 2025). Each real-car ghost uses telemetry from its own onboard video, with position estimated along the track.
+![Cockpit replay with route, pedal inputs and G meter](screenshots/cockpit.jpg)
+
+- **Reference laps.** Open Ghost Replay (幽灵实况) from the main menu. Choose either built-in AI run, Xiaomi's first **06:46.874** lap (October 28, 2024), or its second **06:22.091** lap (April 1, 2025). Each real-car ghost uses telemetry from its own onboard video, with position estimated along the track. [Official Nürburgring laps](https://www.nuerburgring.de/info/nuerburgring/records?locale=en) use a flying start. The production car ran **07:04.957** with the Track Package.
 - **Race your own ghost.** Select a saved lap under 参考圈, enable 跟跑幽灵 and start a time trial. The HUD shows the time difference at your current position.
 - **Watch a lap.** Select 回看本圈 at the finish or 回看最近一圈 on the leaderboard. Select 回放 for entries with a saved trajectory. If you remove the car, the default model can still follow its recorded path.
 - **Playback.** Drag the timeline, pause, adjust playback speed or switch cameras. `←` and `→` skip five seconds. AI and player replays show driving inputs. Real-car references show available telemetry.
