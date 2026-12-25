@@ -1,4 +1,4 @@
-# Beihuan Racing 2.1.7
+# Beihuan Racing 2.1.8
 
 [Play in China](https://beihuan.rth1.xyz/) · [Play on GitHub Pages](https://fanhuawuhen.github.io/beihuan-racing/) · [Open the workshop](https://fanhuawuhen.github.io/beihuan-racing/%E8%B5%9B%E8%BD%A6%E5%B7%A5%E5%9D%8A.html) · [简体中文](README.md)
 
