@@ -1,4 +1,4 @@
-# 北环竞速 2.1.9
+# 北环竞速 2.1.10
 
 [国内试玩](https://beihuan.rth1.xyz/) · [GitHub Pages 试玩](https://fanhuawuhen.github.io/beihuan-racing/) · [打开赛车工坊](https://fanhuawuhen.github.io/beihuan-racing/%E8%B5%9B%E8%BD%A6%E5%B7%A5%E5%9D%8A.html) · [English](README.en.md)
 
